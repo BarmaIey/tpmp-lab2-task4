@@ -1,2 +1,2 @@
-Ivanov Ivan Ivanovich M Russian 180 80 1990 5 10 89001234567 123456 Russia Moscow Moscow Moscow Moscow Lenina 10 5 1 18 12345 Flu O+
-Petrov Petr Petrovich M Russian 175 75 1988 3 20 89007654321 123456 Russia Moscow Moscow Moscow Moscow Tverskaya 15 2 1 12 56789 Cold A+
+Ivanov Ivan Ivanovich M Russian 180 80 1990 5 10 89001234567 123456 Russia Moscow Moscow Moscow Lenina 10 5 1 18 12345 Flu O+
+Petrov Petr Petrovich M Russian 175 75 1988 3 20 89007654321 123456 Russia Moscow Moscow Moscow Tverskaya 15 2 1 12 56789 Cold A+
